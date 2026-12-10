@@ -4,10 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="nosnippet, noimageindex">
-  <meta name="theme-color" content="#181716">
+  <meta name="theme-color" content="#060609">
   <title>Lado B de Gino · ESTO NO ES UNA PAGINA</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="lado-b.css">
+  <link rel="stylesheet" href="themes.css?v=2">
+  <link rel="stylesheet" href="lado-b.css?v=2">
   <script src="themes.js?v=1"></script>
   <script src="sinte.js" defer></script>
   <script src="fractal.js" defer></script>
@@ -17,112 +18,142 @@
   <div class="sleeve">
     <header class="topbar">
       <a class="home-link" href="index.html#entrada-lado-b"><span aria-hidden="true">←</span> La no-página</a>
-      <nav aria-label="Secciones del lado B">
-        <a href="#sinte">Sinte</a>
-        <a href="#fractales">Fractales</a>
-        <a href="#fichines">Fichines</a>
-      </nav>
+      <div class="theme-switcher" role="group" aria-label="Estilo de la página">
+        <button type="button" data-theme-choice="oscuro" aria-label="oscuro" aria-pressed="true">⛧</button>
+        <button type="button" data-theme-choice="cielo" aria-pressed="false">cielo</button>
+        <button type="button" data-theme-choice="reggae" aria-pressed="false">reggae</button>
+      </div>
     </header>
 
-    <main>
-      <div class="mast">
-        <div>
-          <p class="imprint"><span class="groove" aria-hidden="true"></span> DVertical</p>
-          <h1>Lado <i>B</i></h1>
-        </div>
-        <p>Un sinte para hacer ruido, un fractal para perderse y dos fichines de mi GitHub para jugar.</p>
+    <div class="mast">
+      <picture class="mast-skull" aria-hidden="true">
+        <source media="(prefers-reduced-motion: reduce)" srcset="assets/retro-skull.png">
+        <img src="assets/retro-skull.gif" width="99" height="63" alt="">
+      </picture>
+      <div>
+        <p class="imprint">✦ DVertical ✦</p>
+        <h1>LADO <span>B</span></h1>
+        <p>El costado de la no-página donde podés hacer ruido.</p>
       </div>
-
-      <section id="sinte" class="instrument" aria-labelledby="synth-heading">
-        <figure class="oscilloscope">
-          <div class="glass">
-            <img src="assets/lado-b/ondas.webp" width="800" height="560" alt="Una cinta de ondas anaranjadas sobre la cuadrícula del osciloscopio.">
-            <canvas id="wave" width="800" height="560" aria-hidden="true" hidden></canvas>
-          </div>
-          <figcaption><span>Osciloscopio</span><span id="signal">En reposo</span></figcaption>
-        </figure>
-        <div class="synth-panel">
-          <h2 id="synth-heading">Sinte de <i>bolsillo</i></h2>
-          <p class="description" id="keys-hint">Elegí un timbre y tocá. Si usás el teclado, entrá al piano con Tab y probá las letras de las teclas.</p>
-          <fieldset class="patches" id="patches" disabled>
-            <legend>Timbre</legend>
-            <label><input type="radio" name="timbre" value="vidrio" checked><span>Vidrio</span></label>
-            <label><input type="radio" name="timbre" value="cinta"><span>Cinta</span></label>
-            <label><input type="radio" name="timbre" value="organo"><span>Órgano</span></label>
-          </fieldset>
-          <fieldset class="piano" id="piano" aria-describedby="keys-hint" disabled>
-            <legend class="sr-only">Piano de una octava</legend>
-            <div class="octave">
-              <div><button type="button" data-key="a" data-midi="60" aria-label="Do, tecla A"><b>A</b>Do</button><button type="button" class="sharp" data-key="w" data-midi="61" aria-label="Do sostenido, tecla W">W</button></div>
-              <div><button type="button" data-key="s" data-midi="62" aria-label="Re, tecla S"><b>S</b>Re</button><button type="button" class="sharp" data-key="e" data-midi="63" aria-label="Re sostenido, tecla E">E</button></div>
-              <div><button type="button" data-key="d" data-midi="64" aria-label="Mi, tecla D"><b>D</b>Mi</button></div>
-              <div><button type="button" data-key="f" data-midi="65" aria-label="Fa, tecla F"><b>F</b>Fa</button><button type="button" class="sharp" data-key="t" data-midi="66" aria-label="Fa sostenido, tecla T">T</button></div>
-              <div><button type="button" data-key="g" data-midi="67" aria-label="Sol, tecla G"><b>G</b>Sol</button><button type="button" class="sharp" data-key="y" data-midi="68" aria-label="Sol sostenido, tecla Y">Y</button></div>
-              <div><button type="button" data-key="h" data-midi="69" aria-label="La, tecla H"><b>H</b>La</button><button type="button" class="sharp" data-key="u" data-midi="70" aria-label="La sostenido, tecla U">U</button></div>
-              <div><button type="button" data-key="j" data-midi="71" aria-label="Si, tecla J"><b>J</b>Si</button></div>
-              <div><button type="button" data-key="k" data-midi="72" aria-label="Do agudo, tecla K"><b>K</b>Do</button></div>
+      <picture class="mast-skull mast-skull-right" aria-hidden="true">
+        <source media="(prefers-reduced-motion: reduce)" srcset="assets/retro-skull.png">
+        <img src="assets/retro-skull.gif" width="99" height="63" alt="">
+      </picture>
+      <picture class="mast-divider" aria-hidden="true">
+        <source media="(prefers-reduced-motion: reduce)" srcset="assets/retro-blood-divider.png">
+        <img src="assets/retro-blood-divider.gif" width="500" height="73" alt="">
+      </picture>
+    </div>
+    <div class="room-grid">
+      <aside class="room-aside">
+        <nav class="retro-window" aria-labelledby="directory-heading">
+          <h2 class="window-strip" id="directory-heading">NO TE PIERDAS</h2>
+          <ul class="room-links">
+            <li><a href="#sinte">➜ Sinte</a></li>
+            <li><a href="#fractales">➜ Fractales</a></li>
+            <li><a href="#fichines">➜ Fichines</a></li>
+          </ul>
+        </nav>
+        <picture class="room-bat" aria-hidden="true">
+          <source media="(prefers-reduced-motion: reduce)" srcset="assets/retro-bat.png">
+          <img src="assets/retro-bat.gif" width="249" height="107" alt="">
+        </picture>
+      </aside>
+      <main>
+        <section id="sinte" class="retro-window" aria-labelledby="synth-heading">
+          <h2 class="window-strip" id="synth-heading">♫ Sinte de bolsillo</h2>
+          <div class="instrument">
+            <figure class="oscilloscope">
+              <div class="glass">
+                <img src="assets/lado-b/ondas.webp" width="800" height="560" alt="Una cinta de ondas anaranjadas sobre la cuadrícula del osciloscopio.">
+                <canvas id="wave" width="800" height="560" aria-hidden="true" hidden></canvas>
+              </div>
+              <figcaption><span>Osciloscopio</span><span id="signal">En reposo</span></figcaption>
+            </figure>
+            <div class="synth-panel">
+              <p class="description" id="keys-hint">Elegí un timbre y tocá. Si usás el teclado, entrá al piano con Tab y probá las letras de las teclas.</p>
+              <fieldset class="patches" id="patches" disabled>
+                <legend>Timbre</legend>
+                <label><input type="radio" name="timbre" value="vidrio" checked><span>Vidrio</span></label>
+                <label><input type="radio" name="timbre" value="cinta"><span>Cinta</span></label>
+                <label><input type="radio" name="timbre" value="organo"><span>Órgano</span></label>
+              </fieldset>
+              <fieldset class="piano" id="piano" aria-describedby="keys-hint" disabled>
+                <legend class="sr-only">Piano de una octava</legend>
+                <div class="octave">
+                  <div><button type="button" data-key="a" data-midi="60" aria-label="Do, tecla A"><b>A</b>Do</button><button type="button" class="sharp" data-key="w" data-midi="61" aria-label="Do sostenido, tecla W">W</button></div>
+                  <div><button type="button" data-key="s" data-midi="62" aria-label="Re, tecla S"><b>S</b>Re</button><button type="button" class="sharp" data-key="e" data-midi="63" aria-label="Re sostenido, tecla E">E</button></div>
+                  <div><button type="button" data-key="d" data-midi="64" aria-label="Mi, tecla D"><b>D</b>Mi</button></div>
+                  <div><button type="button" data-key="f" data-midi="65" aria-label="Fa, tecla F"><b>F</b>Fa</button><button type="button" class="sharp" data-key="t" data-midi="66" aria-label="Fa sostenido, tecla T">T</button></div>
+                  <div><button type="button" data-key="g" data-midi="67" aria-label="Sol, tecla G"><b>G</b>Sol</button><button type="button" class="sharp" data-key="y" data-midi="68" aria-label="Sol sostenido, tecla Y">Y</button></div>
+                  <div><button type="button" data-key="h" data-midi="69" aria-label="La, tecla H"><b>H</b>La</button><button type="button" class="sharp" data-key="u" data-midi="70" aria-label="La sostenido, tecla U">U</button></div>
+                  <div><button type="button" data-key="j" data-midi="71" aria-label="Si, tecla J"><b>J</b>Si</button></div>
+                  <div><button type="button" data-key="k" data-midi="72" aria-label="Do agudo, tecla K"><b>K</b>Do</button></div>
+                </div>
+              </fieldset>
+              <label class="level" for="volume">Volumen <input id="volume" type="range" min="0" max="100" value="45" disabled></label>
+              <p id="synth-status" class="sr-only" role="status"></p>
+              <noscript><p class="scope-hint">Para tocar el sinte, activá JavaScript.</p></noscript>
             </div>
-          </fieldset>
-          <label class="level" for="volume">Volumen <input id="volume" type="range" min="0" max="100" value="45" disabled></label>
-          <p id="synth-status" class="sr-only" role="status"></p>
-          <noscript><p class="scope-hint">Para tocar el sinte, activá JavaScript.</p></noscript>
-        </div>
-      </section>
-
-      <section id="fractales" class="lab" aria-labelledby="fractal-heading">
-        <div class="section-intro">
-          <h2 id="fractal-heading">Visor <i>fractal</i></h2>
-          <p>Elegí un rincón del conjunto de Mandelbrot, metete en los bordes y guardá la vista que más te guste.</p>
-        </div>
-        <div class="console">
-          <div class="scope">
-            <img src="assets/lado-b/espiral.webp" width="800" height="400" alt="Una espiral de Mandelbrot con filamentos de cobre y marfil sobre fondo oscuro." loading="lazy">
-            <canvas id="fractal" width="800" height="400" tabindex="0" aria-label="Plano fractal interactivo" aria-describedby="scope-hint" hidden></canvas>
           </div>
-          <div id="scope-controls" class="scope-controls" hidden>
-            <div class="scope-fields">
-              <label for="place">Punto de partida</label>
-              <select id="place">
-                <option value="espiral">La espiral</option>
-                <option value="satelite">El satélite</option>
-                <option value="rayos">El abanico</option>
-              </select>
-              <span class="field-label" id="zoom-label">Aumento</span>
-              <div class="zoom-controls" role="group" aria-labelledby="zoom-label">
-                <button id="zoom-out" type="button" aria-label="Alejar">−</button>
-                <output id="zoom" aria-label="Aumento actual">1×</output>
-                <button id="zoom-in" type="button" aria-label="Acercar">+</button>
+        </section>
+
+        <section id="fractales" class="retro-window" aria-labelledby="fractal-heading">
+          <h2 class="window-strip" id="fractal-heading">✶ Visor fractal</h2>
+          <div class="section-intro">
+            <p>Elegí un rincón del conjunto de Mandelbrot, metete en los bordes y guardá la vista que más te guste.</p>
+          </div>
+          <div class="console">
+            <div class="scope">
+              <img src="assets/lado-b/espiral.webp" width="800" height="400" alt="Una espiral de Mandelbrot con filamentos de cobre y marfil sobre fondo oscuro." loading="lazy">
+              <canvas id="fractal" width="800" height="400" tabindex="0" aria-label="Plano fractal interactivo" aria-describedby="scope-hint" hidden></canvas>
+            </div>
+            <div id="scope-controls" class="scope-controls" hidden>
+              <div class="scope-fields">
+                <label for="place">Punto de partida</label>
+                <select id="place">
+                  <option value="espiral">La espiral</option>
+                  <option value="satelite">El satélite</option>
+                  <option value="rayos">El abanico</option>
+                </select>
+                <span class="field-label" id="zoom-label">Aumento</span>
+                <div class="zoom-controls" role="group" aria-labelledby="zoom-label">
+                  <button id="zoom-out" type="button" aria-label="Alejar">−</button>
+                  <output id="zoom" aria-label="Aumento actual">1×</output>
+                  <button id="zoom-in" type="button" aria-label="Acercar">+</button>
+                </div>
+              </div>
+              <div class="scope-actions">
+                <button id="save-fractal" type="button">Guardar PNG <span aria-hidden="true">↓</span></button>
+                <button id="reset-fractal" type="button">Restablecer vista</button>
               </div>
             </div>
-            <div class="scope-actions">
-              <button id="save-fractal" type="button">Guardar PNG <span aria-hidden="true">↓</span></button>
-              <button id="reset-fractal" type="button">Restablecer vista</button>
-            </div>
           </div>
-        </div>
-        <p id="scope-hint" class="scope-hint" hidden>Tocá un punto para acercarte. Con el teclado, usá las flechas sobre la imagen para recorrerla.</p>
-        <noscript><p class="scope-hint">Para explorar esta imagen, activá JavaScript.</p></noscript>
-      </section>
+          <p id="scope-hint" class="scope-hint" hidden>Tocá un punto para acercarte. Con el teclado, usá las flechas sobre la imagen para recorrerla.</p>
+          <noscript><p class="scope-hint">Para explorar esta imagen, activá JavaScript.</p></noscript>
+        </section>
 
-      <section id="fichines" class="arcade" aria-labelledby="arcade-heading">
-        <div class="section-intro">
-          <h2 id="arcade-heading">Los <i>fichines</i></h2>
-          <p>Dos juegos de mi GitHub para abrir en otra pestaña. ¿Laberinto o combate por turnos?</p>
-        </div>
-        <div class="cartridges">
-          <a class="cartridge" href="https://desplazamientovertical.github.io/Labernty/" target="_blank" rel="noopener noreferrer">
-            <img src="assets/lado-b/labernty.png" width="128" height="104" loading="lazy" alt="">
-            <div><h3>Labernty</h3><p>Juntá las diez reliquias y encontrá la salida del laberinto en primera persona.</p><span class="play-link">Jugar <span aria-hidden="true">↗</span></span></div>
-          </a>
-          <a class="cartridge" href="https://desplazamientovertical.github.io/miniwrpg/" target="_blank" rel="noopener noreferrer">
-            <img src="assets/lado-b/minym.png" width="128" height="104" loading="lazy" alt="">
-            <div><h3>Minym RPG</h3><p>Elegí un héroe, peleá por turnos y gastá el oro antes de la próxima ronda.</p><span class="play-link">Jugar <span aria-hidden="true">↗</span></span></div>
-          </a>
-        </div>
-      </section>
-    </main>
+        <section id="fichines" class="retro-window" aria-labelledby="arcade-heading">
+          <h2 class="window-strip" id="arcade-heading">★ Los fichines</h2>
+          <div class="section-intro">
+            <p>Dos juegos de mi GitHub para abrir en otra pestaña.</p>
+          </div>
+          <div class="cartridges">
+            <a class="cartridge" href="https://desplazamientovertical.github.io/Labernty/" target="_blank" rel="noopener noreferrer">
+              <img src="assets/lado-b/labernty.png" width="128" height="104" loading="lazy" alt="">
+              <div><h3>Labernty</h3><p>Juntá las diez reliquias y encontrá la salida del laberinto en primera persona.</p><span class="play-link">Jugar <span aria-hidden="true">↗</span></span></div>
+            </a>
+            <a class="cartridge" href="https://desplazamientovertical.github.io/miniwrpg/" target="_blank" rel="noopener noreferrer">
+              <img src="assets/lado-b/minym.png" width="128" height="104" loading="lazy" alt="">
+              <div><h3>Minym RPG</h3><p>Elegí un héroe, peleá por turnos y gastá el oro antes de la próxima ronda.</p><span class="play-link">Jugar <span aria-hidden="true">↗</span></span></div>
+            </a>
+          </div>
+        </section>
+      </main>
+    </div>
     <footer>
       <a href="index.html#entrada-lado-b">← Volver a la no-página</a>
+      <a class="marble-credit" href="https://www.oocities.org/graphics_by_jo/">Fondo de Graphics by Jo</a>
       <a href="https://github.com/DesplazamientoVertical/ESTO-NO-ES-UNA-PAGINA/blob/main/CREDITOS.md#lado-b">Créditos del lado B</a>
     </footer>
   </div>

@@ -163,6 +163,8 @@ Superficie rugosa rojo vivo/negro: recomendable para títulos.
 
 ## Lado B
 
+El acceso de la portada y el Lado B reutilizan los fondos archivados que ya usa el sitio. El mármol es de Graphics by Jo. La piedra y el cromo vienen de The Horror GIF Necronomicon. Las calaveras, el murciélago y el separador animado están preservados en GifCities. Los fondos de Cielo y Reggae tienen sus fuentes detalladas en [el registro de texturas](assets/retro-theme-sources.json).
+
 El sinte genera cada nota en el navegador con Web Audio. La imagen en reposo del osciloscopio se dibujó con ondas matemáticas. Al tocar, el visor muestra la señal del instrumento.
 
 El visor fractal calcula el conjunto de Mandelbrot en el navegador. La imagen inicial y la miniatura de la portada corresponden a la vista «La espiral».
