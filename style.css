@@ -118,3 +118,43 @@ dialog{background:#000 url('assets/retro-black-stone.jpg') repeat;border:5px rid
 .welcome-box h2 br{display:block}
 @media(prefers-reduced-motion:reduce){.cursor-blood{display:none}}
 
+.lado-b-portal {
+  --portal-paper: #f9ddbc;
+  --portal-ink: #27150f;
+  display: flex;
+  align-items: center;
+  gap: clamp(12px, 2.6vw, 34px);
+  padding: 10px clamp(12px, 3.5vw, 46px);
+  border-bottom: 4px ridge #888;
+  background: #211b18;
+  color: #fff0dc;
+  text-decoration: none;
+}
+.lado-b-portal img {
+  width: clamp(68px, 12vw, 152px);
+  height: auto;
+  border: 1px solid #ad8c76;
+}
+.lado-b-invitacion { display: grid; line-height: 1.22; }
+.lado-b-invitacion strong { color: inherit; font: bold clamp(20px, 2.8vw, 32px)/1.1 Georgia, serif; }
+.lado-b-invitacion > span { margin-top: 4px; font: 13px/1.35 Tahoma, Arial, sans-serif; }
+.lado-b-entrar {
+  margin-left: auto;
+  padding: 6px 12px;
+  border: 2px outset #c5ac9c;
+  background: var(--portal-paper);
+  color: var(--portal-ink);
+  font: bold 14px/1.4 'Courier New', monospace;
+  white-space: nowrap;
+}
+.lado-b-portal:hover .lado-b-entrar { border-style: inset; text-decoration: underline; }
+.lado-b-portal:focus-visible { outline: 3px solid var(--portal-paper); outline-offset: -4px; }
+html[data-theme=cielo] .lado-b-portal { background: #163f71; color: #fff9d3; --portal-paper: #fff2a6; }
+html[data-theme=reggae] .lado-b-portal { background: #0b3216; color: #fff5b3; --portal-paper: #ffdc4b; }
+@media (max-width: 470px) {
+  .lado-b-portal { gap: 9px; padding: 10px 8px; }
+  .lado-b-portal img { width: 62px; }
+  .lado-b-invitacion > span { font-size: 12px; }
+  .lado-b-entrar { padding: 6px; font-size: 12px; }
+}
+

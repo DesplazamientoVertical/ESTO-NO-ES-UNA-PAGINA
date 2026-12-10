@@ -160,3 +160,11 @@ Superficie rugosa rojo vivo/negro: recomendable para títulos.
 - `anti-nazi.gif`: archivo aportado por Gino como `XOYXXVYU52MQ7GBIVTY5ZQ4FYJOWZ2FZ.gif`, incluido sin modificar. `anti-nazi.png` es un fotograma quieto para movimiento reducido. No se estableció su autoría o licencia individual; no se incluye bajo las licencias de otros recursos.
 - `feels-like-we-only-go-backwards.mp3`: audio aportado por Gino como `Tame Impala - Feels Like We Only Go Backwards (Audio) [TZ-W40TEXNc].mp3`, incluido sin modificar. Tema: *Feels Like We Only Go Backwards*, interpretado por Tame Impala. Los derechos pertenecen a sus respectivos titulares; no se incluye bajo las licencias libres de otros recursos.
 - Los patrones de color, las formas y las transformaciones del Modo Impalero están dibujados mediante CSS y código para esta página. El audio comienza al tocar el botón; el efecto crece durante unos 60 segundos y se desactiva con el mismo botón.
+
+## Lado B
+
+El sinte genera cada nota en el navegador con Web Audio. La imagen en reposo del osciloscopio se dibujó con ondas matemáticas. Al tocar, el visor muestra la señal del instrumento.
+
+El visor fractal calcula el conjunto de Mandelbrot en el navegador. La imagen inicial y la miniatura de la portada corresponden a la vista «La espiral».
+
+Las dos ilustraciones en píxeles se hicieron para los accesos a los juegos. Sus repositorios públicos son [Labernty](https://github.com/DesplazamientoVertical/Labernty) y [Minym RPG](https://github.com/DesplazamientoVertical/miniwrpg).
