@@ -170,3 +170,7 @@ El sinte genera cada nota en el navegador con Web Audio. La imagen en reposo del
 El visor fractal calcula el conjunto de Mandelbrot en el navegador. La imagen inicial y la miniatura de la portada corresponden a la vista «La espiral».
 
 Las dos ilustraciones en píxeles se hicieron para los accesos a los juegos. Sus repositorios públicos son [Labernty](https://github.com/DesplazamientoVertical/Labernty) y [Minym RPG](https://github.com/DesplazamientoVertical/miniwrpg).
+
+Para la entrada en forma de collage se consultaron [Cameron's World](https://www.cameronsworld.net/), [Space Jam (1996)](https://www.spacejam.com/1996/) y [MelonKing](https://melonking.net/). El fondo negro de seda, el pentagrama y la vela son los archivos retro acreditados arriba. El disquete y los botones de 88 × 31 son gráficos originales en píxeles.
+
+Sector 404 se hizo para esta página. Las mejores marcas de sus tres mapas se guardan en el navegador.

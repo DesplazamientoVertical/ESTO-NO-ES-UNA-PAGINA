@@ -7,61 +7,94 @@
   <meta name="theme-color" content="#060609">
   <title>Lado B de Gino · ESTO NO ES UNA PAGINA</title>
   <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css?v=16">
+  <link rel="stylesheet" href="theme-sky.css?v=3">
+  <link rel="stylesheet" href="theme-reggae.css?v=3">
   <link rel="stylesheet" href="themes.css?v=2">
-  <link rel="stylesheet" href="lado-b.css?v=2">
+  <link rel="stylesheet" href="lado-b.css?v=3">
   <script src="themes.js?v=1"></script>
   <script src="sinte.js" defer></script>
   <script src="fractal.js" defer></script>
+  <script src="sector.js" defer></script>
 </head>
-<body>
-  <a class="skip-link" href="#sinte">Saltar al sintetizador</a>
-  <div class="sleeve">
-    <header class="topbar">
-      <a class="home-link" href="index.html#entrada-lado-b"><span aria-hidden="true">←</span> La no-página</a>
-      <div class="theme-switcher" role="group" aria-label="Estilo de la página">
-        <button type="button" data-theme-choice="oscuro" aria-label="oscuro" aria-pressed="true">⛧</button>
-        <button type="button" data-theme-choice="cielo" aria-pressed="false">cielo</button>
-        <button type="button" data-theme-choice="reggae" aria-pressed="false">reggae</button>
-      </div>
-    </header>
-
-    <div class="mast">
-      <picture class="mast-skull" aria-hidden="true">
+<body class="lado-b-page">
+  <a class="skip" href="#entrada">Saltar a las entradas</a>
+  <div class="acid-background" aria-hidden="true"></div>
+  <div class="page-shell" id="arriba">
+    <div class="topline"><a class="home-link" href="index.html#entrada-lado-b">← volver a la no-página</a><span>año 2067</span></div>
+    <div class="theme-switcher" role="group" aria-label="Estilo de la página">
+      <button type="button" data-theme-choice="oscuro" aria-label="oscuro" aria-pressed="true">⛧</button>
+      <button type="button" data-theme-choice="cielo" aria-pressed="false">cielo</button>
+      <button type="button" data-theme-choice="reggae" aria-pressed="false">reggae</button>
+    </div>
+    <header class="masthead">
+      <p class="tiny-welcome">~ * ~ SI LLEGASTE HASTA ACÁ, CERRÁ LA PUERTA QUE ENTRA FRÍO ~ * ~</p>
+      <h1><span>EL LADO B</span> <span>DE LA NO-PÁGINA</span></h1>
+      <picture aria-hidden="true">
         <source media="(prefers-reduced-motion: reduce)" srcset="assets/retro-skull.png">
-        <img src="assets/retro-skull.gif" width="99" height="63" alt="">
+        <img class="retro-skull" src="assets/retro-skull.gif" width="99" height="63" alt="">
       </picture>
-      <div>
-        <p class="imprint">✦ DVertical ✦</p>
-        <h1>LADO <span>B</span></h1>
-        <p>El costado de la no-página donde podés hacer ruido.</p>
-      </div>
-      <picture class="mast-skull mast-skull-right" aria-hidden="true">
+      <picture aria-hidden="true">
         <source media="(prefers-reduced-motion: reduce)" srcset="assets/retro-skull.png">
-        <img src="assets/retro-skull.gif" width="99" height="63" alt="">
+        <img class="retro-skull right" src="assets/retro-skull.gif" width="99" height="63" alt="">
       </picture>
-      <picture class="mast-divider" aria-hidden="true">
+      <p class="masthead-bottom">apagá la luz, prendé el monitor <strong>✶ DVertical ✶</strong></p>
+      <picture class="side-b-divider" aria-hidden="true">
         <source media="(prefers-reduced-motion: reduce)" srcset="assets/retro-blood-divider.png">
         <img src="assets/retro-blood-divider.gif" width="500" height="73" alt="">
       </picture>
-    </div>
-    <div class="room-grid">
-      <aside class="room-aside">
-        <nav class="retro-window" aria-labelledby="directory-heading">
-          <h2 class="window-strip" id="directory-heading">NO TE PIERDAS</h2>
-          <ul class="room-links">
-            <li><a href="#sinte">➜ Sinte</a></li>
-            <li><a href="#fractales">➜ Fractales</a></li>
-            <li><a href="#fichines">➜ Fichines</a></li>
-          </ul>
+    </header>
+    <nav class="sticker-bomb side-b-stickers" aria-label="Accesos rápidos">
+      <a class="pasted-sticker" href="#sinte">♫ HACER RUIDO</a>
+      <a class="pasted-sticker" href="#fractales">◎ METERSE EN UN FRACTAL</a>
+      <a class="pasted-sticker" href="#fichines">▣ ECHAR UNA PARTIDA</a>
+    </nav>
+
+    <div class="columns side-b-columns">
+      <aside class="left-column side-b-left">
+        <nav class="window directory side-b-directory" aria-labelledby="directory-heading">
+          <h2 class="titlebar" id="directory-heading">MAPA DEL SÓTANO <span aria-hidden="true">✶</span></h2>
+          <div class="window-body">
+            <p class="hello">¿Te perdiste?</p>
+            <a href="#entrada">➜ La entrada</a>
+            <a href="#bitacora">➜ La bitácora</a>
+            <a href="#salidas">➜ La web vieja</a>
+          </div>
         </nav>
-        <picture class="room-bat" aria-hidden="true">
-          <source media="(prefers-reduced-motion: reduce)" srcset="assets/retro-bat.png">
-          <img src="assets/retro-bat.gif" width="249" height="107" alt="">
+        <section class="window side-b-log" id="bitacora" aria-labelledby="log-heading">
+          <h2 class="titlebar" id="log-heading">BITÁCORA</h2>
+          <div class="window-body">
+            <p>El sótano estrenó entradas y un botón de 88 × 31 para linkearlo.</p>
+            <p class="side-b-note">Quedó un disquete tirado. Cada vez que lo guardo vuelve a aparecer.</p>
+          </div>
+        </section>
+        <picture class="directory-sigil side-b-sigil" aria-hidden="true">
+          <source media="(prefers-reduced-motion: reduce)" srcset="assets/retro-pentagram-silver.png">
+          <img src="assets/retro-pentagram-silver.gif" width="100" height="100" alt="" loading="lazy">
         </picture>
       </aside>
+
       <main>
-        <section id="sinte" class="retro-window" aria-labelledby="synth-heading">
-          <h2 class="window-strip" id="synth-heading">♫ Sinte de bolsillo</h2>
+        <section id="entrada" class="window side-b-entry" aria-labelledby="entry-heading">
+          <h2 class="side-b-entry-title" id="entry-heading">Pasá al <em>sótano.</em></h2>
+          <div class="side-b-doors">
+            <a class="side-b-door" href="#sinte">
+              <img src="assets/lado-b/ondas.webp" width="800" height="560" alt="">
+              <span>el sinte</span>
+            </a>
+            <a class="side-b-door" href="#fractales">
+              <img src="assets/lado-b/espiral-mini.webp" width="304" height="144" alt="">
+              <span>los fractales</span>
+            </a>
+            <a class="side-b-door" href="#fichines">
+              <img src="assets/lado-b/labernty.png" width="128" height="104" alt="">
+              <span>los fichines</span>
+            </a>
+          </div>
+        </section>
+
+        <section id="sinte" class="window side-b-module" aria-labelledby="synth-heading">
+          <div class="section-heading"><h2 id="synth-heading">♫ Sinte de bolsillo</h2></div>
           <div class="instrument">
             <figure class="oscilloscope">
               <div class="glass">
@@ -98,8 +131,8 @@
           </div>
         </section>
 
-        <section id="fractales" class="retro-window" aria-labelledby="fractal-heading">
-          <h2 class="window-strip" id="fractal-heading">✶ Visor fractal</h2>
+        <section id="fractales" class="window side-b-module" aria-labelledby="fractal-heading">
+          <div class="section-heading"><h2 id="fractal-heading">✶ Visor fractal</h2></div>
           <div class="section-intro">
             <p>Elegí un rincón del conjunto de Mandelbrot, metete en los bordes y guardá la vista que más te guste.</p>
           </div>
@@ -133,8 +166,8 @@
           <noscript><p class="scope-hint">Para explorar esta imagen, activá JavaScript.</p></noscript>
         </section>
 
-        <section id="fichines" class="retro-window" aria-labelledby="arcade-heading">
-          <h2 class="window-strip" id="arcade-heading">★ Los fichines</h2>
+        <section id="fichines" class="window side-b-module" aria-labelledby="arcade-heading">
+          <div class="section-heading"><h2 id="arcade-heading">★ Los fichines</h2></div>
           <div class="section-intro">
             <p>Dos juegos de mi GitHub para abrir en otra pestaña.</p>
           </div>
@@ -150,12 +183,99 @@
           </div>
         </section>
       </main>
+
+      <aside class="right-column side-b-right" aria-label="Objetos y enlaces">
+        <div class="side-b-bat" aria-hidden="true">
+          <picture>
+            <source media="(prefers-reduced-motion: reduce)" srcset="assets/retro-bat.png">
+            <img src="assets/retro-bat.gif" width="249" height="107" alt="">
+          </picture>
+        </div>
+        <section class="window side-b-shelf" aria-labelledby="shelf-heading">
+          <h2 class="titlebar" id="shelf-heading">COSAS QUE QUEDARON</h2>
+          <div class="side-b-objects">
+            <picture aria-hidden="true">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/retro-candle.png">
+              <img src="assets/retro-candle.gif" width="82" height="196" alt="" loading="lazy">
+            </picture>
+            <button type="button" id="sector-trigger" aria-label="Examinar el disquete" aria-haspopup="dialog" hidden>
+              <img src="assets/lado-b/disquete.png" width="32" height="32" alt="">
+            </button>
+          </div>
+        </section>
+        <section class="window side-b-link-me" aria-labelledby="link-heading">
+          <h2 class="titlebar" id="link-heading">LINKEAME</h2>
+          <div class="window-body">
+            <a class="pixel-badge" href="assets/lado-b/boton-88.png" download aria-label="Descargar el botón de la no-página">
+              <img src="assets/lado-b/boton-88.png" width="88" height="31" alt="Esto no es una página">
+            </a>
+            <details>
+              <summary>Código del botón</summary>
+              <label class="sr-only" for="badge-code">HTML para pegar en otra página</label>
+              <textarea id="badge-code" rows="5" readonly spellcheck="false">&lt;a href="https://desplazamientovertical.github.io/ESTO-NO-ES-UNA-PAGINA/lado-b.html"&gt;&lt;img src="https://desplazamientovertical.github.io/ESTO-NO-ES-UNA-PAGINA/assets/lado-b/boton-88.png" width="88" height="31" alt="Esto no es una página · Lado B"&gt;&lt;/a&gt;</textarea>
+            </details>
+          </div>
+        </section>
+      </aside>
     </div>
+
+    <section class="portal-strip side-b-outside" id="salidas" aria-labelledby="outside-heading">
+      <h2 id="outside-heading">Salidas a la web vieja</h2>
+      <div>
+        <a href="https://geocities.restorativland.org/" target="_blank" rel="noopener noreferrer">GeoCities Gallery <span>Barrios enteros de páginas rescatadas ↗</span></a>
+        <a href="https://horrorgifs.neocities.org/" target="_blank" rel="noopener noreferrer">Horror GIF Necronomicon <span>El libro de GIFs y fondos oscuros ↗</span></a>
+        <a href="https://melonking.net/" target="_blank" rel="noopener noreferrer">MelonKing <span>Otro rincón para perderse haciendo clic ↗</span></a>
+      </div>
+    </section>
+
     <footer>
-      <a href="index.html#entrada-lado-b">← Volver a la no-página</a>
-      <a class="marble-credit" href="https://www.oocities.org/graphics_by_jo/">Fondo de Graphics by Jo</a>
-      <a href="https://github.com/DesplazamientoVertical/ESTO-NO-ES-UNA-PAGINA/blob/main/CREDITOS.md#lado-b">Créditos del lado B</a>
+      <p>★ ESTO NO ES UNA PAGINA ★</p>
+      <div class="footer-row">
+        <a href="#arriba">↑ volver a la superficie</a>
+        <a href="https://www.oocities.org/graphics_by_jo/">Fondo de Graphics by Jo</a>
+        <a href="https://github.com/DesplazamientoVertical/ESTO-NO-ES-UNA-PAGINA/blob/main/CREDITOS.md#lado-b">Créditos del lado B</a>
+      </div>
     </footer>
   </div>
+
+  <dialog id="sector-dialog" aria-labelledby="sector-title" aria-describedby="sector-help">
+    <header class="dialog-bar">
+      <h2 id="sector-title">Sector 404</h2>
+      <form method="dialog"><button type="submit" id="sector-close" aria-label="Cerrar el juego">×</button></form>
+    </header>
+    <div class="sector-body">
+      <p id="sector-help">Juntá los tres fragmentos <span aria-hidden="true">◆</span> y llegá a la salida <span aria-hidden="true">⇥</span>. Usá las flechas o tocá una casilla al lado tuyo.</p>
+      <div class="sector-panel">
+        <div id="sector-map" role="img" tabindex="0" aria-label="Plano del sector" aria-describedby="sector-help"></div>
+        <div class="sector-console">
+          <label for="sector-level">Sector</label>
+          <select id="sector-level">
+            <option value="0">01 · Arranque</option>
+            <option value="1">02 · Cruce</option>
+            <option value="2">03 · Última copia</option>
+          </select>
+          <dl class="sector-score">
+            <div><dt>Movimientos</dt><dd id="sector-moves">0</dd></div>
+            <div><dt>Fragmentos</dt><dd id="sector-parts">0/3</dd></div>
+            <div><dt>Mejor marca</dt><dd id="sector-best">—</dd></div>
+          </dl>
+          <div class="sector-pad" aria-label="Controles de dirección" role="group">
+            <button type="button" data-step="up" aria-label="Arriba">↑</button>
+            <button type="button" data-step="left" aria-label="Izquierda">←</button>
+            <button type="button" data-step="down" aria-label="Abajo">↓</button>
+            <button type="button" data-step="right" aria-label="Derecha">→</button>
+          </div>
+        </div>
+      </div>
+      <p id="sector-status" role="status" aria-atomic="true"></p>
+      <div class="sector-actions">
+        <button type="button" id="sector-reset">Reiniciar sector</button>
+        <button type="button" id="sector-next" hidden>Siguiente sector →</button>
+        <a class="pixel-badge" id="sector-prize" href="assets/lado-b/sector-404-88.png" download hidden>
+          <img src="assets/lado-b/sector-404-88.png" width="88" height="31" alt=""> Descargar trofeo
+        </a>
+      </div>
+    </div>
+  </dialog>
 </body>
 </html>
